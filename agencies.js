@@ -8343,5 +8343,102 @@ const REAL_AGENCIES = [
         "url": "https://www.uxrplayer.com/deeppersona/index.html"
       }
     ]
+  },
+  {
+    "id": "growbetpartners",
+    "name": "Growbetpartners",
+    "tagline": "Growbet Partners is an India-focused Market Entry and Business Consulting firm, helping international companies understa...",
+    "longDescription": "Growbet Partners is an India-focused Market Entry and Business Consulting firm, helping international companies understand, enter and grow in India. We support market assessment, entry strategy, partner/distributor identification, due diligence, GTM strategy, business setup and market development. Our USP is the combination of India market intelligence, primary research and on-ground execution, enabling clients to move from market understanding to practical implementation. We also support consulting firms as an extended India execution partner.",
+    "website": "Growbetpartners",
+    "tags": [
+      "B2B",
+      "Focus Groups",
+      "Panel Management",
+      "Market Sizing",
+      "Brand Tracking"
+    ],
+    "region": "India",
+    "founded": "2013",
+    "minProjectSize": "N/A",
+    "employees": "1-10",
+    "detailUrl": "",
+    "emails": [
+      "kamleshkumar16may@gmail.com"
+    ],
+    "keyPeople": [
+      {
+        "name": "kamlesh kumar",
+        "role": "Key Contact"
+      }
+    ],
+    "services": [
+      "B2B",
+      "Focus Groups",
+      "Panel Management"
+    ],
+    "solutions": [
+      "Market Sizing",
+      "Brand Tracking"
+    ],
+    "facility": [],
+    "contact": "kamlesh kumar",
+    "email": "kamleshkumar16may@gmail.com"
+  },
+  {
+    "id": "research-nester-japan",
+    "name": "Research Nester Japan",
+    "tagline": "Research Nester は、企業に信頼できる情報とデータに基づく洞察を提供する、日本における評判の高い市場調査会社です。専門性の高い日本市場調査レポートは、企業が業界動向、消費者行動、競合状況を把握し、戦略的な意思決定を行う上で役立...",
+    "longDescription": "Research Nester は、企業に信頼できる情報とデータに基づく洞察を提供する、日本における評判の高い市場調査会社です。専門性の高い日本市場調査レポートは、企業が業界動向、消費者行動、競合状況を把握し、戦略的な意思決定を行う上で役立ちます。ヘルスケア、自動車、テクノロジー、化学・先端材料、製造、エネルギー、消費財など、幅広い分野にわたる市場調査レポートを提供しています。各レポートは、正確性、市場関連性、そして将来予測に重点を置いて作成されています。専門のアナリストチームと高度な調査手法を備えたResearch Nesterは、日本国内のローカル企業とグローバル企業の両方をサポートする洞察を提供します。",
+    "website": "https://www.researchnester.jp/",
+    "tags": [
+      "B2B",
+      "Online Surveys",
+      "Segmentation",
+      "U&A Studies",
+      "Market Sizing",
+      "Survey Platform"
+    ],
+    "region": "Japan",
+    "founded": "2016",
+    "minProjectSize": "N/A",
+    "employees": "51-200",
+    "detailUrl": "",
+    "emails": [
+      "researchnesterjapan@gmail.com"
+    ],
+    "keyPeople": [
+      {
+        "name": "Naomi Kosugi",
+        "role": "Key Contact"
+      }
+    ],
+    "services": [
+      "B2B",
+      "Online Surveys"
+    ],
+    "solutions": [
+      "Segmentation",
+      "U&A Studies",
+      "Market Sizing"
+    ],
+    "facility": [
+      "Survey Platform"
+    ],
+    "contact": "Naomi Kosugi",
+    "email": "researchnesterjapan@gmail.com",
+    "caseStudies": [
+      {
+        "title": "View Case Study",
+        "url": "https://www.researchnester.jp/industry-reports"
+      },
+      {
+        "title": "View Case Study",
+        "url": "https://www.researchnester.jp/market-forecast-cagr-size-data"
+      },
+      {
+        "title": "View Case Study",
+        "url": "https://www.researchnester.jp/industry-analysis"
+      }
+    ]
   }
 ];
