@@ -8440,5 +8440,49 @@ const REAL_AGENCIES = [
         "url": "https://www.researchnester.jp/industry-analysis"
       }
     ]
+  },
+  {
+    "id": "haice-data",
+    "name": "HAICE DATA (海册数据)",
+    "tagline": "HAICE DATA is a research data service that compliantly collects publicly available overseas web data by target website, ...",
+    "longDescription": "HAICE DATA is a research data service that compliantly collects publicly available overseas web data by target website, region, keyword and fields, then cleans, de-duplicates and delivers XLSX, CSV or JSON files with source links and collection dates. It supports desk research, competitor and price monitoring, supplier discovery and market sizing for procurement, operations and marketing teams. Only public pages are collected; no login-walled or paywalled content.",
+    "website": "https://haicedata.com",
+    "tags": [
+      "Shopper & Retail",
+      "Consumers",
+      "B2B",
+      "Data Visualisation",
+      "Segmentation",
+      "Market Sizing",
+      "Pricing Studies"
+    ],
+    "region": "China",
+    "founded": "N/A",
+    "minProjectSize": "N/A",
+    "employees": "N/A",
+    "detailUrl": "",
+    "emails": [
+      "shengjun+haice@mail.grokbot.com"
+    ],
+    "keyPeople": [
+      {
+        "name": "Shengjun Zhang",
+        "role": "Key Contact"
+      }
+    ],
+    "services": [
+      "Shopper & Retail",
+      "Consumers",
+      "B2B",
+      "Data Visualisation"
+    ],
+    "solutions": [
+      "Segmentation",
+      "Market Sizing",
+      "Pricing Studies"
+    ],
+    "facility": [],
+    "contact": "Shengjun Zhang",
+    "email": "shengjun+haice@mail.grokbot.com"
   }
 ];
