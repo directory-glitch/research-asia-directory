@@ -8349,18 +8349,18 @@ const REAL_AGENCIES = [
     "name": "Growbetpartners",
     "tagline": "Growbet Partners is an India-focused Market Entry and Business Consulting firm, helping international companies understa...",
     "longDescription": "Growbet Partners is an India-focused Market Entry and Business Consulting firm, helping international companies understand, enter and grow in India. We support market assessment, entry strategy, partner/distributor identification, due diligence, GTM strategy, business setup and market development. Our USP is the combination of India market intelligence, primary research and on-ground execution, enabling clients to move from market understanding to practical implementation. We also support consulting firms as an extended India execution partner.",
-    "website": "Growbetpartners",
+    "website": "https://growbetpartners.com/",
     "tags": [
-      "B2B",
-      "Focus Groups",
-      "Panel Management",
+      "Social & Public",
+      "Consumers",
       "Market Sizing",
-      "Brand Tracking"
+      "Idea Workshop",
+      "AI moderator"
     ],
     "region": "India",
-    "founded": "2013",
+    "founded": "2023",
     "minProjectSize": "N/A",
-    "employees": "1-10",
+    "employees": "51-200",
     "detailUrl": "",
     "emails": [
       "kamleshkumar16may@gmail.com"
@@ -8372,15 +8372,16 @@ const REAL_AGENCIES = [
       }
     ],
     "services": [
-      "B2B",
-      "Focus Groups",
-      "Panel Management"
+      "Social & Public",
+      "Consumers"
     ],
     "solutions": [
       "Market Sizing",
-      "Brand Tracking"
+      "Idea Workshop"
     ],
-    "facility": [],
+    "facility": [
+      "AI moderator"
+    ],
     "contact": "kamlesh kumar",
     "email": "kamleshkumar16may@gmail.com"
   },
