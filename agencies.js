@@ -8517,5 +8517,32 @@ const REAL_AGENCIES = [
     ],
     "facility": [],
     "email": "info@teikoku-no1.jp"
+  },
+  {
+    "id": "nove-inc",
+    "name": "NOVE Inc.",
+    "tagline": "NOVE Inc. is a Tokyo marketing agency that researches how Japanese buyers find and compare suppliers. For international ...",
+    "longDescription": "NOVE Inc. is a Tokyo marketing agency that researches how Japanese buyers find and compare suppliers. For international companies entering Japan, we review local competitors, Japanese search queries, product pages and industry directories. We identify the questions buyers ask, which alternatives they consider and how they might contact a supplier. Clients use our findings to choose a sales channel, adapt their Japanese website or approach potential distributors. We can then run campaigns in Japanese and report on inquiries and sales meetings in English.",
+    "website": "https://www.no-ve.co.jp/japan-market-entry",
+    "tags": [
+      "Consumers",
+      "B2B"
+    ],
+    "region": "Japan",
+    "founded": "N/A",
+    "minProjectSize": "N/A",
+    "employees": "N/A",
+    "detailUrl": "",
+    "emails": [
+      "info@no-ve.co.jp"
+    ],
+    "keyPeople": [],
+    "services": [
+      "Consumers",
+      "B2B"
+    ],
+    "solutions": [],
+    "facility": [],
+    "email": "info@no-ve.co.jp"
   }
 ];
