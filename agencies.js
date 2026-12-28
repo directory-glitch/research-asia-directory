@@ -8485,5 +8485,37 @@ const REAL_AGENCIES = [
     "facility": [],
     "contact": "Shengjun Zhang",
     "email": "shengjun+haice@mail.grokbot.com"
+  },
+  {
+    "id": "teikoku-no-1-research",
+    "name": "帝国リサーチ組合合同会社 | TEIKOKU No.1 RESEARCH",
+    "tagline": "TEIKOKU No.1 RESEARCH, operated by 帝国リサーチ組合合同会社 in Tokyo, conducts market research for companies and advertising agencie...",
+    "longDescription": "TEIKOKU No.1 RESEARCH, operated by 帝国リサーチ組合合同会社 in Tokyo, conducts market research for companies and advertising agencies in Japan. We compare sales and market share, design consumer surveys and measure customer satisfaction. To examine claims that a product or service is the first of its kind, we research patent publications, academic papers and product announcements in Japan and overseas. We document the scope of the comparison, sample, sources, findings and limitations in the final report.",
+    "website": "https://teikoku-no1.jp/",
+    "tags": [
+      "Consumers",
+      "B2B",
+      "Online Surveys",
+      "CSAT & NPS"
+    ],
+    "region": "Japan",
+    "founded": "2026",
+    "minProjectSize": "N/A",
+    "employees": "N/A",
+    "detailUrl": "",
+    "emails": [
+      "info@teikoku-no1.jp"
+    ],
+    "keyPeople": [],
+    "services": [
+      "Consumers",
+      "B2B",
+      "Online Surveys"
+    ],
+    "solutions": [
+      "CSAT & NPS"
+    ],
+    "facility": [],
+    "email": "info@teikoku-no1.jp"
   }
 ];
